@@ -6,10 +6,11 @@
 
 
 ## Vad har du lärt dig/vad var svårt?
-Bestämma grid var inte det lättaste?
+dubbelkolla allt du skriver
+css och html var svårt ><
 
 ## Vad ska du göra nästa gång?
-Börja med en css fil och börja med HTML dokumentet med header meny etc
+fortsätta med att sätta ut viktiga element på sidan för att få klart strukturen.
 
 # 2018-01-19
 
