@@ -1,8 +1,8 @@
 # 2018-01-26
 
 ## Vad har jag gjort idag
-*Skapat htmldokument och css dokument, skapat en header och main.
-*Ändrat på grid från 7columns till 9 columns.
+* Skapat htmldokument och css dokument, skapat en header och main.
+* Ändrat på grid från 7columns till 9 columns.
 
 
 ## Vad har du lärt dig/vad var svårt?
