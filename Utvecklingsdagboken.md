@@ -1,6 +1,18 @@
 # 2018-01-26
 
 ## Vad har jag gjort idag
+xxx
+
+
+## Vad har du lärt dig/vad var svårt?
+xxx
+
+## Vad ska du göra nästa gång?
+xxx
+
+# 2018-01-26
+
+## Vad har jag gjort idag
 * Skapat htmldokument och css dokument, skapat en header och main.
 * Ändrat på grid från 7columns till 9 columns.
 
@@ -23,3 +35,19 @@ Bestämma grid var inte det lättaste?
 
 ## Vad ska du göra nästa gång?
 Börja med en css fil och börja med HTML dokumentet med header meny etc
+
+
+
+
+# 2018-01-26
+
+## Vad har jag gjort idag
+xxx
+
+
+## Vad har du lärt dig/vad var svårt?
+xxx
+
+## Vad ska du göra nästa gång?
+xxx
+
