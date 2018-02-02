@@ -7,7 +7,7 @@
 
 ## Vad har du lärt dig/vad var svårt?
 dubbelkolla allt du skriver
-css och html var svårt ><
+css och html, var svårt ><
 
 ## Vad ska du göra nästa gång?
 fortsätta med att sätta ut viktiga element på sidan för att få klart strukturen.
