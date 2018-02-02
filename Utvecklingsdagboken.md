@@ -1,14 +1,14 @@
-# 2018-01-26
+# 2018-02-02
 
 ## Vad har jag gjort idag
-xxx
+lagt till lite fler element, lagt till en knapp
 
 
 ## Vad har du lärt dig/vad var svårt?
-xxx
+Jag har återupptäckt lite kod
 
 ## Vad ska du göra nästa gång?
-xxx
+fixa min knapp och lägga in javascript för listan.
 
 # 2018-01-26
 
