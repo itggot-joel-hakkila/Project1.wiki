@@ -3,9 +3,10 @@
 ## Vad har jag gjort idag
 fixat min meny
 
-
 ## Vad har du lärt dig/vad var svårt?
 lite hur en bit javaskript fungerar
+position
+
 
 ## Vad ska du göra nästa gång?
 lägga in knappar i main och listan.
