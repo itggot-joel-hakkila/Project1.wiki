@@ -1,6 +1,15 @@
-lägg till
+# 2018-03-05
 
-# 2018-01-09
+## Vad har jag gjort idag
+Börjat lite med mina andra sidor
+
+## Vad har du lärt dig/vad var svårt?
+
+
+## Vad ska du göra nästa gång?
+fixa menyn och ändra sidor och lägga in bilder.
+
+# 2018-02-09
 
 ## Vad har jag gjort idag
 fixat min meny
