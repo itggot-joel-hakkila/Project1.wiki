@@ -1,3 +1,17 @@
+# 2018-03-09
+
+## Vad har jag gjort idag
+lagt till fält för att logga in på framsidan 
+
+
+## Vad har du lärt dig/vad var svårt?
+inget särskilt utan har bara använt saker jag redan kan relativt bra.
+
+## Vad ska du göra nästa gång?
+sluuuut
+
+
+
 # 2018-03-05
 
 ## Vad har jag gjort idag
