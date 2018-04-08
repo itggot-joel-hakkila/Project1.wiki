@@ -1,3 +1,16 @@
+# 2018-03-16 --> 2018-04-08
+(totalt mellan denna tiden för jag glömt att pusha :s )
+
+## Vad har jag gjort
+xxx
+
+
+## Vad har du lärt dig/vad var svårt?
+xxx
+
+## Vad ska du göra nästa gång?
+xxx
+
 # 2018-03-09
 
 ## Vad har jag gjort idag
